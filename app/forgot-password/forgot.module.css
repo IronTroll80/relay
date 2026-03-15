@@ -1,0 +1,57 @@
+.container{
+    padding: 2rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+}
+
+.title{
+    font-size: 32px;
+    margin-top: 1rem;
+}
+
+.subtitle{
+    color: #cdcdcd;
+    width: 85%;
+    font-size: 14px;
+}
+
+.form{
+    display: flex;
+    flex-direction: column;
+    margin-top: 1rem;
+    gap: 1.5rem;
+}
+
+.confirmButton{
+    width: 100%;
+    background-color: var(--main-color);
+    font-size: 14px;
+    border-radius: .25rem;
+    border: none;
+    margin-top: 5rem;
+    padding: .8rem;
+    font-weight: 600;
+    color: var(--background)
+}
+
+.complete{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    padding: 1rem;
+    justify-content: center;
+    height: 83vh;
+    gap: 1rem;
+}
+
+.complete h1{
+    font-size: 24px;
+}
+
+.complete p{
+    font-size: 14px;
+    width: 80%;
+    color: #cdcdcd;
+}

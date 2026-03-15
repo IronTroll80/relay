@@ -1,0 +1,84 @@
+.container{
+    display: flex;
+    flex-direction: column;
+    padding: 1.5rem;
+    border-top: 1px solid #d9d9d9;
+}
+
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header div{
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+}
+
+.header div p{
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.header span{
+    font-size: 10px;
+    color: #CDCDCD;
+}
+
+.postContent{
+    margin-top: .5rem;
+}
+
+.postContent h4{
+    font-size: 14px;
+}
+
+.postContent h4 span{
+    color: var(--main-color);
+}
+
+.imageContainer{
+    position: relative;
+    width: 100%;
+    aspect-ratio: 2/1;
+    margin: 1rem 0;
+}
+
+.interact{
+    display: flex;
+    gap: 1rem;
+    margin-top: .5rem;
+}
+
+.interact button{
+    display: flex;
+    gap: .5rem;
+    align-items: center;
+    padding: .4rem .4rem;
+    background-color: #9DB1CD57;
+    border-radius: .5rem;
+    font-size: 10px;
+}
+
+.inactive svg{
+    fill: none;
+    stroke: #fff;
+    transition: .4s;
+}
+
+.active{
+    animation: blueClick .3s ease-in-out forwards;
+}
+
+.active svg{
+    fill: white;
+}
+
+
+@keyframes blueClick {
+     0%{background-color: #9DB1CD57;transform: scale(1) translateY(0);}
+     50%{background-color: var(--main-color); transform: scale(1.05) translateY(-1);}
+     100%{background-color: var(--main-color); transform: scale(1) translateY(0);}
+}

@@ -1,0 +1,12 @@
+.back{
+    padding: .4rem;
+    background-color: #2a7beb57;
+    color: var(--main-color);
+    border-radius: .5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    aspect-ratio: 1/1;
+    font-weight: 600;
+}

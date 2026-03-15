@@ -1,0 +1,77 @@
+.container{
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: .7rem;
+}
+
+.title{
+    font-size: 32px;
+    margin-top: 1rem;
+}
+
+.container span{
+    color: var(--main-color)
+}
+
+.subtitle{
+    color: #cdcdcd;
+    width: 85%;
+    font-size: 14px;
+}
+
+.form{
+    display: flex;
+    flex-direction: column;
+}
+
+.inputGroup{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-top: .5rem;
+}
+
+.forgotPassword{
+    text-align: right;
+    font-weight: 600;
+    font-size: 12px;
+    width: 100%;
+    padding: .6rem;
+}
+
+.checkGroup{
+    display: flex;
+    gap: .5rem;
+    margin-top: 1.5rem;
+}
+
+.checkGroup input{
+    width: 20px;
+}
+
+.checkGroup label{
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.checkGroup label span{
+    font-style: italic;
+}
+
+.confirmButton{
+    width: 100%;
+    background-color: var(--main-color);
+    font-size: 14px;
+    border-radius: .25rem;
+    border: none;
+    margin-top: 5rem;
+    padding: .8rem;
+    font-weight: 600;
+    color: var(--background)
+}
+
+.footerQuestion{
+    font-size: 12px;
+    text-align: center;
+}
